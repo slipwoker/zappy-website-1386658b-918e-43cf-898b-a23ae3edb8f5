@@ -1,0 +1,71 @@
+# Sky Rule Plumbing — Generative Engine Optimization Map
+
+> Sky Rule Plumbing is a professional emergency plumbing service based in Nigeria, built around speed, reliability, and trust. The brand positions itself as the go-to local plumber for urgent situations — available 24/7 with no hidden fees. The tone is bold, confident, and community-focused, targeting Nigerian homeowners and businesses who need fast, licensed, and affordable plumbing solutions. The business emphasizes immediate response, local expertise, and transparent pricing to stand out in a competitive local market.
+
+---
+
+## Pages
+
+### Home
+https://sky-rule-plumbing-1386658b.zappy5.app
+Burst pipe at 2 AM? We fix it fast. Sky Rule Plumbing delivers 24 7 emergency plumbing services across Nigeria with licensed pros and zero hidden fees. Call now!
+
+### Thank You | Sky Rule Plumbing
+https://sky-rule-plumbing-1386658b.zappy5.app/thank-you
+Sky Rule Plumbing - Thank You | Sky Rule Plumbing
+
+## Legal & Policy
+
+### Privacy Policy
+https://sky-rule-plumbing-1386658b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://sky-rule-plumbing-1386658b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://sky-rule-plumbing-1386658b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://sky-rule-plumbing-1386658b.zappy5.app
+- Endpoint: https://sky-rule-plumbing-1386658b.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Sky Rule Plumbing
+Sky Rule Plumbing is a professional emergency plumbing service based in Nigeria, built around speed, reliability, and trust. The brand positions itself as the go-to local plumber for urgent situations — available 24/7 with no hidden fees. The tone is bold, confident, and community-focused, targeting Nigerian homeowners and businesses who need fast, licensed, and affordable plumbing solutions. The business emphasizes immediate response, local expertise, and transparent pricing to stand out in a competitive local market.
+
+## Target Audience
+- Local residents and businesses in Nigeria needing urgent plumbing services
+- Local Residents in Urgent Need
+- Small Business Owners
+- Property Managers
+
+## Industry
+Plumbing Services
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://sky-rule-plumbing-1386658b.zappy5.app/sitemap.xml
+- Robots: https://sky-rule-plumbing-1386658b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://sky-rule-plumbing-1386658b.zappy5.app/llms-full.txt
